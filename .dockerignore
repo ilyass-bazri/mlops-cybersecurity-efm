@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+data/
+mlruns/
+monitoring/reports/
+
+.git/
+.gitignore
+
+node_modules/

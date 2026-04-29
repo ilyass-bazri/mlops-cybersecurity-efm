@@ -1,0 +1,13 @@
+pandas
+numpy==1.26.4
+scikit-learn
+xgboost
+fastapi
+uvicorn
+mlflow
+joblib
+pytest
+httpx
+prometheus-client
+evidently==0.4.16
+python-multipart
